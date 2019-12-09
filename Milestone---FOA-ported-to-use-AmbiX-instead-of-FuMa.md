@@ -63,3 +63,21 @@ gCenterY = gfx_h * 0.5;
 ## Improve GUI for encoders
 
 These plugins will be more user-friendly if it is clear fromt he GUI how channel assignments are set up.
+
+## Add loudspeaker polarity indicator to decoder GUIs
+
+@lossius in relation to the GUI enhancement #9, (RMS) levels are now displayed for loudspeaker feeds.
+
+Add an indicator to illustrate the average polarity of channel output feeds. This is "easily" calculated. E.g.:
+
+`polarityLF = TimeAverage(LF * W)`
+
+By monitoring the polarity of `polarityLF` we can determine whether the average signal presented at `LF` is "in phase" or "out of phase" with W. This is a _very useful_ indicator illustrating decoder performance and sound-field quality.
+
+More details... there are actually three states of interest:
+
+`polarity > 0` means "in phase"
+`polarity = 0` means "in quadrature"
+`polarity < 0` means "out of phase"
+
+I'm thinking these states could be represented by a colour or shading change of the current metering.
