@@ -97,3 +97,6 @@ More details... there are actually three states of interest:
 `polarity < 0` means "out of phase"
 
 I'm thinking these states could be represented by a colour or shading change of the current metering.
+
+# Provide feedback when a track is set up with an insufficient number of channels
+
