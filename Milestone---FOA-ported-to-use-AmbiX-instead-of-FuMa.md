@@ -102,3 +102,46 @@ I'm thinking these states could be represented by a colour or shading change of 
 
 Provide feedback to the user when a track is set up with an insufficient number of channels
 
+#Review reporting of latency in kernel-based plugins
+
+Message from witti:
+
+Quite some time ago i tried to change the code of the js amp-modelers
+to make them reporting the correct latency (in samples) they are introducing with
+the different IRs. The method is not very elegant, but it seems to work and maybe it helps
+to fix some problems some of your plugins have, too.
+
+What i did was:
+Getting the value which is responsible for the latency and
+make a slider from that. Then in @slider i've added pdc_delay and
+top/bottom channels.
+
+Example for your UHJ decoder:
+
+old:
+
+````
+@sample
+// Update delay compensation
+pdc_delay = ((1.5 * mKernelSize)|0) - 2;
+
+// Delay compensation affects channels 1-2
+pdc_bot_ch=0;
+pdc_top_ch=2;
+````
+
+new:
+
+````
+slider3:0,(read-only) PDC delay
+
+@slider
+pdc_delay = slider3;
+pdc_bot_ch=0;
+pdc_top_ch=2;
+
+@sample
+// Update delay compensation
+slider3 = ((1.5 * mKernelSize)|0) - 2;
+sliderchange(slider3);
+````
