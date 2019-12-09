@@ -5,6 +5,9 @@ As plugins are updated, their names need to change so that old and new versions 
 * Old version has names starting with `ATK FOA (something)`
 * New version has names starting with `ATK O1A (something)`
 
+&nbsp;
+&nbsp;
+
 # GUI Improvements
 
 ## Redraw efficiency
@@ -60,11 +63,13 @@ gCenterY = gfx_h * 0.5;
 );
 ````
 
+&nbsp;
+
 ## Improve GUI for encoders
 
 These plugins will be more user-friendly if it is clear fromt he GUI how channel assignments are set up.
 
-
+&nbsp;
 
 ## Update GUIs for FOA Transforms
 
@@ -78,7 +83,7 @@ To implement will require a brief conversation with @lossius as to details.
 
 **This is further discussed in [Issue 24](https://github.com/ambisonictoolkit/atk-reaper/issues/24). Even though that issue is closed (moved here), the information in the discussion remains valid, and should be refered to when implementing this.**
 
-
+&nbsp;
 
 ## Add loudspeaker polarity indicator to decoder GUIs
 
@@ -98,9 +103,15 @@ More details... there are actually three states of interest:
 
 I'm thinking these states could be represented by a colour or shading change of the current metering.
 
+&nbsp;
+&nbsp;
+
 # Warning when insufficient number of channels
 
 Provide feedback to the user when a track is set up with an insufficient number of channels
+
+&nbsp;
+&nbsp;
 
 #Review reporting of latency in kernel-based plugins
 
