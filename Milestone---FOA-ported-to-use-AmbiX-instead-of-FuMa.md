@@ -5,7 +5,9 @@ As plugins are updated, their names need to change so that old and new versions 
 * Old version has names starting with `ATK FOA (something)`
 * New version has names starting with `ATK O1A (something)`
 
-# GUI redraw Efficiency
+# GUI Improvements
+
+## Redraw efficiency
 
 In the FuMa version of the plugins, the GUI gets redrawn all the time. This ought to be changed so that they only redraw when needed, saving quite a bit of CPU. Doing so should be part of this milestone.
 
@@ -57,3 +59,7 @@ gCenterY = gfx_h * 0.5;
 
 );
 ````
+
+## Improve GUI for encoders
+
+These plugins will be more user-friendly if it is clear fromt he GUI how channel assignments are set up.
