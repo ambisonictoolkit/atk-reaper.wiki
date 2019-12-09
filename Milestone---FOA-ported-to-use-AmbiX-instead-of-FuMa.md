@@ -98,5 +98,7 @@ More details... there are actually three states of interest:
 
 I'm thinking these states could be represented by a colour or shading change of the current metering.
 
-# Provide feedback when a track is set up with an insufficient number of channels
+# Warning when insufficient number of channels
+
+Provide feedback to the user when a track is set up with an insufficient number of channels
 
