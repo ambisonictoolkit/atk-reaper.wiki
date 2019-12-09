@@ -113,7 +113,7 @@ Provide feedback to the user when a track is set up with an insufficient number 
 &nbsp;
 &nbsp;
 
-#Review reporting of latency in kernel-based plugins
+# Review reporting of latency in kernel-based plugins
 
 Message from witti:
 
