@@ -64,6 +64,22 @@ gCenterY = gfx_h * 0.5;
 
 These plugins will be more user-friendly if it is clear fromt he GUI how channel assignments are set up.
 
+
+
+## Update GUIs for FOA Transforms
+
+Update the indication of perceived localization focus from _|rV|_ to _|rE|_.
+
+Mapping to _|rE|_ offers a stronger sense of how localized an encoded planewave will appear after transform.
+
+This change will require an update to the figures presented in documentation for [atk-sc3](https://github.com/ambisonictoolkit/atk-sc3).
+
+To implement will require a brief conversation with @lossius as to details.
+
+This is further discussed in [Issue 24](https://github.com/ambisonictoolkit/atk-reaper/issues/24). Even though that issue is closed (moved here), the information in the discussion remains valid, and should be refered to when implementing this.
+
+
+
 ## Add loudspeaker polarity indicator to decoder GUIs
 
 @lossius in relation to the GUI enhancement #9, (RMS) levels are now displayed for loudspeaker feeds.
