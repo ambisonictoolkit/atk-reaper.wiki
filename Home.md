@@ -2,5 +2,5 @@ These wiki pages are used to develop and collect general concepts for specificat
 
 # Milestones:
 
-* [FOA: Use AmbiX instead of FuMa](milestone_foa_ambix)
+* [FOA: Use AmbiX instead of FuMa](Milestone:-FOA-ported-to-use-AmbiX-instead-of-FuMa)
 * [HOA development](milestone_hoa)
