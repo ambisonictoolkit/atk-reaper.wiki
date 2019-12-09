@@ -76,7 +76,7 @@ This change will require an update to the figures presented in documentation for
 
 To implement will require a brief conversation with @lossius as to details.
 
-This is further discussed in [Issue 24](https://github.com/ambisonictoolkit/atk-reaper/issues/24). Even though that issue is closed (moved here), the information in the discussion remains valid, and should be refered to when implementing this.
+**This is further discussed in [Issue 24](https://github.com/ambisonictoolkit/atk-reaper/issues/24). Even though that issue is closed (moved here), the information in the discussion remains valid, and should be refered to when implementing this.**
 
 
 
