@@ -8,6 +8,7 @@
     * [Improve GUI for encoders](#improve-gui-for-encoders)
     * [Update GUIs for FOA Transforms](#update-guis-for-foa-transforms)
     * [Add loudspeaker polarity indicator to decoder GUIs](#add-loudspeaker-polarity-indicator-to-decoder-guis)
+    * [Review mouse action in small interfaces](#review-mouse-action-in-small-interfaces)
 * [Report latency in kernel-based plugins](#report-latency-in-kernel-based-plugins)
 
 &nbsp;
@@ -154,6 +155,15 @@ More details... there are actually three states of interest:
 `polarity < 0` means "out of phase"
 
 I'm thinking these states could be represented by a colour or shading change of the current metering.
+
+&nbsp;
+
+
+
+
+## Review mouse action in small interfaces
+
+With Reaper 6 it is possible to add JSFX GUIs to Track or Mix panels. This is very attractive with ATK, as the user then can monitor and interact with encoders and transforms from track panels or the mixer. The GUI is pretty small when embedded within these panels. Do we want to implement a way of fine-tuning parameter values in the GUI when it is small?
 
 &nbsp;
 
