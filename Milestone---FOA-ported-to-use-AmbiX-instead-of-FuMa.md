@@ -1,3 +1,21 @@
+# Content
+
+* [Naming conventions](#naming-conventions)
+* [GUI Improvements](#giu-improvements)
+    * [Redraw efficiency](redraw-efficiency)
+    * [Improve GUI for encoders](#improve-gui-for-encoders)
+    * [Update GUIs for FOA Transforms](#update-guis-for-foa-transforms)
+    * [Add loudspeaker polarity indicator to decoder GUIs](#add-loudspeaker-polarity-indicator-to-decoder-guis)
+* [Warning when an insufficient number of channels](#warning-when-an-insufficient-number-of-channels)
+* [Report latency in kernel-based plugins](#report-latency-in-kernel-based-plugins)
+
+&nbsp;
+
+&nbsp;
+
+
+
+
 # Naming conventions
 
 As plugins are updated, their names need to change so that old and new versions are not mixed up in Reaper projects. The approach to this will be similar to how Blue Ripple did the same transition:
@@ -6,7 +24,11 @@ As plugins are updated, their names need to change so that old and new versions 
 * New version has names starting with `ATK O1A (something)`
 
 &nbsp;
+
 &nbsp;
+
+
+
 
 # GUI Improvements
 
@@ -65,11 +87,26 @@ gCenterY = gfx_h * 0.5;
 
 &nbsp;
 
+
+
+
+## State that plugin uses AmbiX
+
+For plugins with GUIs this can be part of the GUI. For plugins without GUIs I need to consider how best to do this. Maybe all plugins should have GUIs, even if they are not really used for anything?
+
+&nbsp;
+
+
+
+
 ## Improve GUI for encoders
 
 These plugins will be more user-friendly if it is clear fromt he GUI how channel assignments are set up.
 
 &nbsp;
+
+
+
 
 ## Update GUIs for FOA Transforms
 
@@ -84,6 +121,9 @@ To implement will require a brief conversation with @lossius as to details.
 **This is further discussed in [Issue 24](https://github.com/ambisonictoolkit/atk-reaper/issues/24). Even though that issue is closed (moved here), the information in the discussion remains valid, and should be refered to when implementing this.**
 
 &nbsp;
+
+
+
 
 ## Add loudspeaker polarity indicator to decoder GUIs
 
@@ -104,16 +144,24 @@ More details... there are actually three states of interest:
 I'm thinking these states could be represented by a colour or shading change of the current metering.
 
 &nbsp;
+
 &nbsp;
 
-# Warning when insufficient number of channels
+
+
+
+# Warning when an insufficient number of channels
 
 Provide feedback to the user when a track is set up with an insufficient number of channels
 
 &nbsp;
+
 &nbsp;
 
-# Review reporting of latency in kernel-based plugins
+
+
+
+# Report latency in kernel-based plugins
 
 Message from witti:
 
