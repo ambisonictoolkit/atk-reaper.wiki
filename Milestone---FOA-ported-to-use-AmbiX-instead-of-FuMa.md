@@ -5,6 +5,7 @@
     * [State that plugin uses AmbiX](#state-that-plugin-uses-ambix)
     * [Warning when an insufficient number of channels](#warning-when-an-insufficient-number-of-channels)
     * [Redraw efficiency](#redraw-efficiency)
+    * [Different background colours for encoders, transforms and decoders](#different-background-colours-for-encoders-transforms-and-decoders)
     * [Improve GUI for encoders](#improve-gui-for-encoders)
     * [Update GUIs for FOA Transforms](#update-guis-for-foa-transforms)
     * [Add loudspeaker polarity indicator to decoder GUIs](#add-loudspeaker-polarity-indicator-to-decoder-guis)
@@ -108,6 +109,19 @@ gCenterY = gfx_h * 0.5;
 
 );
 ````
+
+&nbsp;
+
+
+
+
+## Different background colours for encoders, transforms and decoders
+
+Consider to use different background colours for the different kinds of plugins:
+
+* Encode => Red
+* Transform => Green
+* Decode => Blue
 
 &nbsp;
 
