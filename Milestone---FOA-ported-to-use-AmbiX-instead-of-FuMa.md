@@ -1,8 +1,8 @@
 # Content
 
 * [Naming conventions](#naming-conventions)
-* [GUI Improvements](#giu-improvements)
-    * [Redraw efficiency](redraw-efficiency)
+* [GUI Improvements](#gui-improvements)
+    * [Redraw efficiency](#redraw-efficiency)
     * [Improve GUI for encoders](#improve-gui-for-encoders)
     * [Update GUIs for FOA Transforms](#update-guis-for-foa-transforms)
     * [Add loudspeaker polarity indicator to decoder GUIs](#add-loudspeaker-polarity-indicator-to-decoder-guis)
