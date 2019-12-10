@@ -2,12 +2,12 @@
 
 * [Naming conventions](#naming-conventions)
 * [GUI Improvements](#gui-improvements)
-    * [Redraw efficiency](#redraw-efficiency)
     * [State that plugin uses AmbiX](#state-that-plugin-uses-ambix)
+    * [Warning when an insufficient number of channels](#warning-when-an-insufficient-number-of-channels)
+    * [Redraw efficiency](#redraw-efficiency)
     * [Improve GUI for encoders](#improve-gui-for-encoders)
     * [Update GUIs for FOA Transforms](#update-guis-for-foa-transforms)
     * [Add loudspeaker polarity indicator to decoder GUIs](#add-loudspeaker-polarity-indicator-to-decoder-guis)
-* [Warning when an insufficient number of channels](#warning-when-an-insufficient-number-of-channels)
 * [Report latency in kernel-based plugins](#report-latency-in-kernel-based-plugins)
 
 &nbsp;
@@ -32,6 +32,24 @@ As plugins are updated, their names need to change so that old and new versions 
 
 
 # GUI Improvements
+
+## State that plugin uses AmbiX
+
+For plugins with GUIs this can be part of the GUI. For plugins without GUIs I need to consider how best to do this. Maybe all plugins should have GUIs, even if they are not really used for anything? Combined with the below point, there are strong arguments for always providing GUIs.
+
+&nbsp;
+
+
+
+
+## Warning when an insufficient number of channels
+
+Provide feedback to the user when a track is set up with an insufficient number of channels
+
+&nbsp;
+
+
+
 
 ## Redraw efficiency
 
@@ -91,15 +109,6 @@ gCenterY = gfx_h * 0.5;
 
 
 
-## State that plugin uses AmbiX
-
-For plugins with GUIs this can be part of the GUI. For plugins without GUIs I need to consider how best to do this. Maybe all plugins should have GUIs, even if they are not really used for anything?
-
-&nbsp;
-
-
-
-
 ## Improve GUI for encoders
 
 These plugins will be more user-friendly if it is clear fromt he GUI how channel assignments are set up.
@@ -143,17 +152,6 @@ More details... there are actually three states of interest:
 `polarity < 0` means "out of phase"
 
 I'm thinking these states could be represented by a colour or shading change of the current metering.
-
-&nbsp;
-
-&nbsp;
-
-
-
-
-# Warning when an insufficient number of channels
-
-Provide feedback to the user when a track is set up with an insufficient number of channels
 
 &nbsp;
 
