@@ -9,7 +9,7 @@
     * [Update GUIs for FOA Transforms](#update-guis-for-foa-transforms)
     * [Add loudspeaker polarity indicator to decoder GUIs](#add-loudspeaker-polarity-indicator-to-decoder-guis)
     * [Review mouse action in small interfaces](#review-mouse-action-in-small-interfaces)
-* [Report latency in kernel-based plugins](#report-latency-in-kernel-based-plugins)
+    * [Report latency in kernel-based plugins](#report-latency-in-kernel-based-plugins)
 
 &nbsp;
 
@@ -169,12 +169,10 @@ With Reaper 6 it is possible to add JSFX GUIs to Track or Mix panels. This is ve
 
 &nbsp;
 
-&nbsp;
 
 
 
-
-# Report latency in kernel-based plugins
+## Report latency in kernel-based plugins
 
 Message from witti:
 
