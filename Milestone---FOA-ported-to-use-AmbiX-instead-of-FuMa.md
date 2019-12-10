@@ -40,6 +40,8 @@ For plugins with GUIs this can be part of the GUI.
 
 For plugins without GUIs I need to consider how best to do this. Maybe all plugins should have GUIs, even if they are not really used for anything? Combined with the below point, there are strong arguments for always providing GUIs.
 
+Is this to behave differently when the GUI window is large or small (small as when embedded in Track or Mixer Panels?)
+
 &nbsp;
 
 
