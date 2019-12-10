@@ -123,6 +123,8 @@ Consider to use different background colours for the different kinds of plugins:
 * Transform => Green
 * Decode => Blue
 
+All variations should be darkish and discrete.
+
 &nbsp;
 
 
