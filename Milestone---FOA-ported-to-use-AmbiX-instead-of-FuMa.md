@@ -3,6 +3,7 @@
 * [Naming conventions](#naming-conventions)
 * [GUI Improvements](#gui-improvements)
     * [Redraw efficiency](#redraw-efficiency)
+    * [State that plugin uses AmbiX](#state-that-plugin-uses-ambix)
     * [Improve GUI for encoders](#improve-gui-for-encoders)
     * [Update GUIs for FOA Transforms](#update-guis-for-foa-transforms)
     * [Add loudspeaker polarity indicator to decoder GUIs](#add-loudspeaker-polarity-indicator-to-decoder-guis)
