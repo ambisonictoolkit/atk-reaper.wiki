@@ -1,6 +1,7 @@
 # Content
 
 * [Naming conventions](#naming-conventions)
+* [Code refactoring](#code-refactoring)
 * [GUI Improvements](#gui-improvements)
     * [State that plugin uses AmbiX](#state-that-plugin-uses-ambix)
     * [Warning when an insufficient number of channels](#warning-when-an-insufficient-number-of-channels)
@@ -25,6 +26,17 @@ As plugins are updated, their names need to change so that old and new versions 
 
 * Old version has names starting with `ATK FOA (something)`
 * New version has names starting with `ATK O1A (something)`
+
+&nbsp;
+
+&nbsp;
+
+
+
+
+# Code refactoring
+
+Make all atk library code use namespace pseudo-objects as outlined [here](http://reaper.fm/sdk/js/userfunc.php#js_userfunc), similar to how this is done in the [cookdsp](https://github.com/belangeo/cookdsp) library
 
 &nbsp;
 
