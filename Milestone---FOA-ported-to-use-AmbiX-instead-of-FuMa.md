@@ -2,16 +2,7 @@
 
 * [Naming conventions](#naming-conventions)
 * [Code refactoring](#code-refactoring)
-* [GUI Improvements](#gui-improvements)
-    * [State that plugin uses AmbiX](#state-that-plugin-uses-ambix)
-    * [Warning when an insufficient number of channels](#warning-when-an-insufficient-number-of-channels)
-    * [Redraw efficiency](#redraw-efficiency)
-    * [Different background colours for encoders, transforms and decoders](#different-background-colours-for-encoders-transforms-and-decoders)
-    * [Improve GUI for encoders](#improve-gui-for-encoders)
-    * [Update GUIs for FOA Transforms](#update-guis-for-foa-transforms)
-    * [Add loudspeaker polarity indicator to decoder GUIs](#add-loudspeaker-polarity-indicator-to-decoder-guis)
-    * [Review mouse action in small interfaces](#review-mouse-action-in-small-interfaces)
-    * [Report latency in kernel-based plugins](#report-latency-in-kernel-based-plugins)
+* [State that plugin uses AmbiX](#state-that-plugin-uses-ambix)
 
 &nbsp;
 
