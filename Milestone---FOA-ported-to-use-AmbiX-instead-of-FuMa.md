@@ -36,9 +36,7 @@ Make all atk library code use namespace pseudo-objects as outlined [here](http:/
 
 
 
-# GUI Improvements
-
-## State that plugin uses AmbiX
+# State that plugin uses AmbiX
 
 For plugins with GUIs this can be part of the GUI.
 
