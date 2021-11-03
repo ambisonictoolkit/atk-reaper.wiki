@@ -1,6 +1,14 @@
 # GUI Improvements
 
 
+## Using FuMa
+
+Add display notification that the plugins currently use FuMa. In the AmbiX milestone this will be changed to AmbiX.
+
+&nbsp;
+
+
+
 ## Add support for retina screens
 
 Use the `gfx_ext_retina` flag as documented [here](https://www.reaper.fm/sdk/js/gfx.php#js_gfx): If set to 1.0 on initialization, will be updated to 2.0 if high resolution display is supported, and if so gfx_w/gfx_h/etc will be doubled.
