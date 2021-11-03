@@ -3,7 +3,7 @@
 
 ## Using FuMa
 
-Add display notification that the plugins currently use FuMa. In the AmbiX milestone this will be changed to AmbiX.
+Add display notification that the plugins currently use FuMa. In the AmbiX milestone, this will be changed to AmbiX.
 
 &nbsp;
 
@@ -101,7 +101,7 @@ All variations should be darkish and discrete.
 
 ## Improve GUI for encoders
 
-These plugins will be more user-friendly if it is clear fromt he GUI how channel assignments are set up.
+These plugins will be more user-friendly if it is clear from the GUI how the channel assignments are set up.
 
 &nbsp;
 
@@ -114,11 +114,11 @@ Update the indication of perceived localization focus from _|rV|_ to _|rE|_.
 
 Mapping to _|rE|_ offers a stronger sense of how localized an encoded planewave will appear after transform.
 
-This change will require an update to the figures presented in documentation for [atk-sc3](https://github.com/ambisonictoolkit/atk-sc3).
+This change will require an update to the figures presented in the documentation for [atk-sc3](https://github.com/ambisonictoolkit/atk-sc3).
 
 To implement will require a brief conversation with @lossius as to details.
 
-**This is further discussed in [Issue 24](https://github.com/ambisonictoolkit/atk-reaper/issues/24). Even though that issue is closed (moved here), the information in the discussion remains valid, and should be refered to when implementing this.**
+**This is further discussed in [Issue 24](https://github.com/ambisonictoolkit/atk-reaper/issues/24). Even though that issue is closed (moved here), the information in the discussion remains valid, and should be referred to when implementing this.**
 
 &nbsp;
 
