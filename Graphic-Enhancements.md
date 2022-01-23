@@ -1,7 +1,7 @@
 # GUI Improvements
 
 
-## Using FuMa
+## Using FuMa - **Done**
 
 Add display notification that the plugins currently use FuMa. In the AmbiX milestone, this will be changed to AmbiX.
 
@@ -9,7 +9,7 @@ Add display notification that the plugins currently use FuMa. In the AmbiX miles
 
 
 
-## Add support for retina screens
+## Add support for retina screens - **Done**
 
 Use the `gfx_ext_retina` flag as documented [here](https://www.reaper.fm/sdk/js/gfx.php#js_gfx): If set to 1.0 on initialization, will be updated to 2.0 if high resolution display is supported, and if so gfx_w/gfx_h/etc will be doubled.
 
@@ -17,7 +17,7 @@ Use the `gfx_ext_retina` flag as documented [here](https://www.reaper.fm/sdk/js/
 
 
 
-## Warning when an insufficient number of channels
+## Warning when an insufficient number of channels - **Done**
 
 Provide feedback to the user when a track is set up with an insufficient number of channels
 
@@ -26,7 +26,7 @@ Provide feedback to the user when a track is set up with an insufficient number 
 
 
 
-## Redraw efficiency
+## Redraw efficiency - **Done**
 
 In the FuMa version of the plugins, the GUI gets redrawn all the time. This ought to be changed so that they only redraw when needed, saving quite a bit of CPU. Doing so should be part of this milestone.
 
@@ -84,7 +84,7 @@ gCenterY = gfx_h * 0.5;
 
 
 
-## Different background colours for encoders, transforms and decoders
+## Different background colours for encoders, transforms and decoders - **Done**
 
 Consider to use different background colours for the different kinds of plugins:
 
@@ -99,7 +99,7 @@ All variations should be darkish and discrete.
 
 
 
-## Improve GUI for encoders
+## Improve GUI for encoders - **Done**
 
 These plugins will be more user-friendly if it is clear from the GUI how the channel assignments are set up.
 
