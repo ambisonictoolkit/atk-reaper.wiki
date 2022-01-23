@@ -1,4 +1,4 @@
-[Track Muestone Progress](https://github.com/ambisonictoolkit/atk-reaper/milestone/9)
+[Track Milestone Progress](https://github.com/ambisonictoolkit/atk-reaper/milestone/9)
 
 &nbsp;
 
